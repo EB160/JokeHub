@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles/style.css">
+  <title>JokeHub</title>
+</head>
+<body>
+  <header>
+    <h1>
+      JokeHub
+    </h1>
+  </header>
+  <main>
+    <div class="container">
+      <form id="myForm" method="get">
+        <h2>Pick a Category:</h2>
+        <div class="inputs">
+        <input id="programming" type="submit" value="💻 Programming" formaction="/get-programming">
+        <input id="misc" type="submit" value="😂 Misc" formaction="/get-misc">
+        <input id="dark" type="submit" value="🖤 Dark" formaction="/get-dark">
+        <input id="pun" type="submit" value="🃏 Pun" formaction="/get-pun">
+        <input id="spooky" type="submit" value="👻 Spooky" formaction="/get-spooky">
+        <input id="christmas" type="submit" value="🎅 Christmas" formaction="/get-christmas">
+      </div>
+      </form>
+      <div class="display-joke">
+        <p>
+         <%- content %>
+        </p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

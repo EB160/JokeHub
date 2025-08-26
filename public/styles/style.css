@@ -1,0 +1,128 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Comic-Sans-Custom";
+  src: url("../fonts/Comic-Sans-MS.ttf") format("truetype");
+}
+
+body{
+  font-family: Comic-Sans-Custom, sans-serif;
+  background: linear-gradient(135deg, #816c6c, #c5a880);
+}
+
+header{
+  background-color: darkslateblue;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+h1{
+  color: aquamarine;
+}
+
+.container{
+  width: 100%;
+  text-align: center;
+  margin-top: 20px;
+}
+
+h2{
+  color: aquamarine;
+  margin: .4em;
+}
+
+.inputs{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 10px;
+}
+
+.inputs input{
+  padding: .5em;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+.inputs input:hover{
+  cursor: pointer;
+  transform: scale(1.05);
+}
+
+/*  INPUTS STYLES */
+
+#programming{
+  background-color: #0d4e7c;
+}
+
+#misc{
+  background-color: #706868;
+}
+
+#dark{
+  background-color: #2a2929;
+}
+
+#pun{
+  background-color: #a59718;
+}
+
+#spooky{
+  background-color: #FF6F00;
+}
+
+#christmas{
+  background-color: #388E3C;
+}
+
+/*  INPUTS HOVER STYLES */
+
+#programming:hover{
+  background-color: #083a5d;
+}
+
+#misc:hover{
+  background-color: rgb(66, 61, 61);
+}
+
+#dark:hover{
+  background-color: #121212;
+}
+
+#pun:hover{
+  background-color: #887c11;
+}
+
+#spooky:hover{
+  background-color: #d86003;
+}
+
+#christmas:hover{
+  background-color: #2f8133;
+}
+
+.display-joke{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 100px auto;
+  border-radius: 20px;
+  background-color: #afaaaa;
+  height: 400px;
+  width: 500px;
+  max-height: 350px;
+  max-width: 450px;
+  padding: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.display-joke p{
+  color: rgb(231, 241, 235);
+  font-size: 1em;
+  line-height: 1.5em;
+}
